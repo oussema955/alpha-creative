@@ -4,7 +4,7 @@ var M=[
 ["Lucas M.","Casual",27,"Sousse","1,83 m","FR · EN","Casual, E-commerce","★★",[70,80,92,85],"lucas"],
 ["Rayan S.","Business",29,"Tunis","1,80 m","AR · FR · EN","Business, Corporate","★★",[76,88,84,81],"rayan"],
 ["Amine H.","Lifestyle",31,"Tunis","1,82 m","AR · FR · EN","Lifestyle, Mode","★★★",[83,91,86,78],"amine"]
-].map(function(a){var u="../images/"+a[9];return{n:a[0],t:a[1],age:a[2],ville:a[3],taille:a[4],lang:a[5],spec:a[6],rar:a[7],img:[u+"-1.jpg",u+"-2.jpg"],s:[["Expression",a[8][0]],["Présence",a[8][1]],["Régularité",a[8][2]],["Polyvalence",a[8][3]]]}});
+].map(function(a){var u="images/"+a[9];return{n:a[0],t:a[1],age:a[2],ville:a[3],taille:a[4],lang:a[5],spec:a[6],rar:a[7],img:[u+"-1.jpg",u+"-2.jpg"],s:[["Expression",a[8][0]],["Présence",a[8][1]],["Régularité",a[8][2]],["Polyvalence",a[8][3]]]}});
 /* Remplacer les photos : images/adam-1.jpg, adam-2.jpg, etc. */
 function im(src,alt){return '<img src="'+src+'" alt="'+alt+'" loading="lazy">'}
 var g=document.getElementById("mgrid"),paused=false,cur=0,raf=0,dir=1,reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
